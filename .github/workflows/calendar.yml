@@ -16,7 +16,7 @@ jobs:
           bash build.sh
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.js docs/red.svg docs/blue.svg
+          git add docs/data.js docs/red*.svg docs/blue*.svg README.md
           git diff --cached --quiet || git commit -m "Refresh public calendar"
           git push
       - name: Rebuild interactive page
