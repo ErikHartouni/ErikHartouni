@@ -27,17 +27,33 @@
 
 <h2 align="center">Contributions</h2>
 
-<details name="blue-year" open><summary><strong>2026</strong></summary>
+<details name="blue-year" open><summary><strong>2027</strong></summary>
+
+<details name="blue-2027" open><summary>▶ Play · Animated view</summary>
+
+<img width="100%" src="./docs/blue.svg" alt="2027 contribution calendar">
+
+</details>
+
+<details name="blue-2027"><summary>⏸ Pause · Still view</summary>
+
+<img width="100%" src="./docs/blue-still.svg" alt="2027 contribution calendar">
+
+</details>
+
+</details>
+
+<details name="blue-year"><summary><strong>2026</strong></summary>
 
 <details name="blue-2026" open><summary>▶ Play · Animated view</summary>
 
-<img width="100%" src="./docs/blue.svg" alt="2026 contribution calendar">
+<img width="100%" src="./docs/blue2026.svg" alt="2026 contribution calendar">
 
 </details>
 
 <details name="blue-2026"><summary>⏸ Pause · Still view</summary>
 
-<img width="100%" src="./docs/blue-still.svg" alt="2026 contribution calendar">
+<img width="100%" src="./docs/blue2026-still.svg" alt="2026 contribution calendar">
 
 </details>
 
@@ -147,17 +163,33 @@ May the Force be with you.
 
 <h2 align="center">Contributions</h2>
 
-<details name="red-year" open><summary><strong>2026</strong></summary>
+<details name="red-year" open><summary><strong>2027</strong></summary>
+
+<details name="red-2027" open><summary>▶ Play · Animated view</summary>
+
+<img width="100%" src="./docs/red.svg" alt="2027 contribution calendar">
+
+</details>
+
+<details name="red-2027"><summary>⏸ Pause · Still view</summary>
+
+<img width="100%" src="./docs/red-still.svg" alt="2027 contribution calendar">
+
+</details>
+
+</details>
+
+<details name="red-year"><summary><strong>2026</strong></summary>
 
 <details name="red-2026" open><summary>▶ Play · Animated view</summary>
 
-<img width="100%" src="./docs/red.svg" alt="2026 contribution calendar">
+<img width="100%" src="./docs/red2026.svg" alt="2026 contribution calendar">
 
 </details>
 
 <details name="red-2026"><summary>⏸ Pause · Still view</summary>
 
-<img width="100%" src="./docs/red-still.svg" alt="2026 contribution calendar">
+<img width="100%" src="./docs/red2026-still.svg" alt="2026 contribution calendar">
 
 </details>
 
